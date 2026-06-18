@@ -1,0 +1,60 @@
+.calculator {
+
+    display: flex;
+    flex-direction: column;
+ 
+    width: 400px;
+    height: 500px;
+   
+    box-sizing: border-box;
+    margin: auto;
+}
+ /* sets rows to take up an equal amt of the container */
+.row {
+    display: flex;
+    flex: 1;
+    
+}
+
+
+/* for each row that has 4 boxes it shares the row of boxes equally */
+.box {
+    
+    flex: 1;
+    font-size: 18px;
+    
+}
+
+.boxDisplay {
+    flex: 1;
+
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid black;
+    
+    border-radius: 5px;
+
+    
+}
+
+.result{
+    display: flex;
+    font-size: clamp(2rem, 6vw, 4rem);
+    color: #1a1a1a;
+    justify-content: flex-end;
+    align-items: flex-end;
+   
+}
+
+.op {
+    background-color: #D6FFFF;
+    
+}
+
+/* .num, .dot, .clear, .equal {
+    
+} */
+
+
+
+
